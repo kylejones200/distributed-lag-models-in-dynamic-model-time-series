@@ -11,14 +11,7 @@ A distributed lag model assumes that the dependent variable at time t depends on
 
 - Yt is the dependent variable (e.g., sales, temperature, or production). - Xt is an independent variable (e.g., advertising spending, weather conditions, or economic indicators). - k is the maximum lag length. - βi are the coefficients that determine the impact of each lag. - ϵt is the error term.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
