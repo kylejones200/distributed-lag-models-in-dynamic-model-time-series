@@ -2,17 +2,19 @@
 
 import logging
 from datetime import datetime
+from pathlib import Path
 
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import signalplot
 import statsmodels.api as sm
 from matplotlib.ticker import FuncFormatter
 from pandas_datareader import data as web
 from statsmodels.tsa.seasonal import seasonal_decompose
 from visualization import plot_decomposition, plot_time_series
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 logger = logging.getLogger(__name__)
 logging.basicConfig(
@@ -65,7 +67,6 @@ def set_visualization_style():
     """
     Set global matplotlib visualization style parameters.
     """
-    signalplot.apply(font_family="serif")
 
 
 def set_plot_style(ax, data: pd.DataFrame, time_column, value_columns):
